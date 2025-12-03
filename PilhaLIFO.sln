@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PilhaLIFO", "PilhaLIFO.csproj", "{4EC8AF9A-75C8-420C-99A7-02154343B435}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4EC8AF9A-75C8-420C-99A7-02154343B435}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EC8AF9A-75C8-420C-99A7-02154343B435}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EC8AF9A-75C8-420C-99A7-02154343B435}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EC8AF9A-75C8-420C-99A7-02154343B435}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42A6C732-FF5B-4E96-A7D1-A9A7BDE614DF}
+	EndGlobalSection
+EndGlobal
